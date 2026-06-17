@@ -1,9 +1,11 @@
 const router = require('express').Router();
 const auth = require('../middleware/auth');
-const { registrarUsuario, obtenerPerfil} = require('../controllers/usuariosController');
+const { registrarUsuario, registrarUsuarioAdmin,  obtenerPerfil} = require('../controllers/usuariosController');
 
 
 router.post('/registro', registrarUsuario);
+
+router.post('/registro_admin', registrarUsuarioAdmin);
 
 router.get('/perfil', auth, obtenerPerfil);
 
