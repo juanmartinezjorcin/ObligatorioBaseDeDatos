@@ -146,3 +146,5 @@ Frontend/
 | `general` | Comprar entradas, transferir, ver perfil | Registro normal (`/register`) |
 | `administrador` | Crear eventos, habilitar sectores | Endpoint `registro_admin` (manual, no expuesto en UI pública) |
 | `funcionario` | Escanear y validar entradas en la puerta | Endpoint `registro_funcionario` (manual, requiere asignación de evento/sector y dispositivo) |
+
+prueva de pull recuest de otra cosa
