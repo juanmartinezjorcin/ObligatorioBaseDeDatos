@@ -14,7 +14,7 @@ module.exports = async (req, res, next) => {
   const token = header.split('Bearer ')[1];
   try {
     const decoded = await getAuth().verifyIdToken(token);
-
+      req.auth = decoded;
     const [rows] = await pool.query(
       'SELECT * FROM usuario WHERE id_usuario = ?',
       [decoded.uid]
